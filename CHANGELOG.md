@@ -1,4 +1,9 @@
 # Changelog
+## v0.5.12 - _sync firmware/flashing agent guidance_
+
+### Added
+- `AGENTS.md`: `Firmware/Microcontroller Projects (REQUIRED)` subsection (under Version Bumping) and `Flashing / Uploading to Hardware` subsection (under Collaboration Standards) -- both had been drafted and/or appended only to `dpx_new_project`'s or another repo's `AGENTS.md` instead of landing here in the canonical template, so neither synced out to new/indoctrinated projects. Added here as the source of truth; `dpx_new_project`'s copy had stray references to an unrelated repo and has been cleaned up to match.
+
 ## v0.5.11 - _self-hosted Pages theme, drop mattgraham attribution banner_
 
 ### Added or Changed
