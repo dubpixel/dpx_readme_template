@@ -1,4 +1,9 @@
 # Changelog
+## Unreleased
+
+### Added or Changed
+- `AGENTS.md`: added "How big is a PR?" (one branch and PR per major change, tweaks ride on the feature branch, no stacking) and pointed the branching rule at it
+
 ## v0.5.11 - _self-hosted Pages theme, drop mattgraham attribution banner_
 
 ### Added or Changed

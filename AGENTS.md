@@ -130,7 +130,7 @@ These actions are **required** and must happen automatically. **NEVER ask permis
 
 **BEFORE starting ANY code changes:**
 
-1. Create a new branch from the default branch (master/main)
+1. Create a new branch from the default branch (master/main), one per major change (see "How big is a PR?" below)
 2. Never work directly on default branch
 3. Branch naming conventions:
 
@@ -382,6 +382,11 @@ Examples:
 - `[MQTT] Add BLE decoder support`
 - `[Docs] Consolidate architecture documentation`
 - `[Telegraf] Fix enum processor deprecation`
+
+**How big is a PR?** One branch and one PR per **major change** or issue: a new feature, a new
+subsystem, a hardware fix. Small follow-up tweaks and fixes go on the branch of the feature they
+belong to, and don't each get a PR. Don't pile unrelated features onto one branch, and don't stack
+branches on each other. Use `Closes #N` in the PR body when it finishes an issue.
 
 **NEVER ask permission to create the PR - just do it.**
 
