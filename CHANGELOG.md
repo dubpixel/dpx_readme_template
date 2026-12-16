@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.5.15 - _firmware flash alert: one spoken take_
+
+### Added or Changed
+- `AGENTS.md` "Firmware Flash Alert": the project name and "shipping now" are now one Piper utterance, rendered once and cached by its text, so the voice matches and there is no gap between two files.
+
 ## v0.5.14 - _firmware flash alert names the project_
 
 ### Added or Changed

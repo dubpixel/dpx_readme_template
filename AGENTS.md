@@ -705,8 +705,8 @@ Agents should infer and follow the conventions of the language they're working i
 
 If `~/.claude/scripts/shipping-alert.sh` exists on this machine, run it in the same command
 before every firmware flash: `~/.claude/scripts/shipping-alert.sh; pio run -d firmware -t upload`.
-It plays three soft chimes, the short project name once, a 1 second pause, then a calm
-"shipping now" (macOS `afplay`), so the user knows which board is about to flash. The board
+It plays three soft chimes, then the short project name and "shipping now" as one calm spoken
+phrase (macOS `afplay`), so the user knows which board is about to flash. The board
 resets on upload and cuts off whatever the user is testing, so this warns them. It lives in the
 user's home folder and is not copied into projects; if the file is missing, skip it.
 
@@ -716,6 +716,9 @@ in `~/.claude/scripts/shipping-names/<folder-name>.txt`, one short line (1 to 3 
 service from the script. With no file, the script speaks an automatic name (drops `dpx_`/`dpx-`
 and a trailing `_frm`/`_fw`/`_firmware`, turns `_` and `-` into spaces) and prints a one-line
 hint to stderr. Give sibling folders (firmware and hardware) names that sound different.
+The phrase ("<name>. Shipping now.") is rendered once with Piper as a single take, so the voice, pitch
+and loudness match from start to finish, and cached by its text in `shipping-names/cache/`. Piper only
+runs the first time for a new or changed name; later runs just play the cached file.
 
 ---
 
