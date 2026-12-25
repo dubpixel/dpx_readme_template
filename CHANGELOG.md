@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.5.17 - _add never-choose-a-license rule to AGENTS.md_
+
+### Added
+- `AGENTS.md`: `Never Choose a License Unprompted` subsection (under Core Principles) and a checklist line. Agents must not create, copy, change or delete a LICENSE file (or license fields/badges) unless the owner names the license in the session; the template's own Unlicense `LICENSE.txt` is never copied into a project; a missing or inherited Unlicense is flagged, not fixed. Added after an audit found about 20 dpx repos that picked up the Unlicense from the template without anyone choosing it.
+- `README.md`: the License section now says the template's LICENSE covers the template itself only and is never copied into new projects. The audit skill (`dpx-audit-project`) gained a license check (inherited Unlicense, public repo with no LICENSE, README/LICENSE mismatch).
+
 ## v0.5.16 - _add an ESP32 sound player code template_
 
 ### Added

@@ -211,6 +211,8 @@ Don't forget to give the project a star! Thanks again!
 
   Distributed under the UNLICENSE License. See `LICENSE.txt` for more information.
 
+  The LICENSE in this repo covers the template itself only; it is not copied into new projects, which start with no license until their owner picks one.
+
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
